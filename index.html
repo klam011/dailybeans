@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>dailybeans • Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- 💡 FAVICON (unchanged, keep as is) -->
+  <link rel="preload" as="image" href="kbeans-icon.png?cb=20251005">
+  <link rel="icon" href="kbeans-icon.png?cb=20251005" sizes="any" type="image/png">
+  <link rel="shortcut icon" href="kbeans-icon.png?cb=20251005">
+  <link rel="apple-touch-icon" href="kbeans-icon.png?cb=20251005">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="description" content="dailybeans — the grind never bean so good. Hand-crafted coffee, baked goods, and cozy vibes." />
+</head>
+
+<body class="theme-dailybeans">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="kbeans-icon.png?cb=20251005" alt="dailybeans logo">
+        dailybeans
+      </a>
+     <nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="#about">About Us</a>
+  <a href="menu.html">Menu</a>
+  <a href="drink-coldbrew.html">Featured</a>
+  <a href="menu.html#cart" class="cart-link" aria-label="View cart" title="Cart">
+  🛒
+  <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+</a>
+ 
+</a>
+</nav>
+
+
+    </div>
+  </header>
+
+<!-- HERO: Full-bleed image with centered title/buttons (swiping bg + dots) -->
+<section class="landing-hero">
+  <!-- Background slider (decorative) -->
+  <div class="landing-bg-wrap" aria-hidden="true">
+    <div class="landing-track" id="heroTrack">
+      <img class="landing-slide" src="images/hero1.jpg" alt="">
+      <img class="landing-slide" src="images/hero2.jpg" alt="">
+      <img class="landing-slide" src="images/hero3.jpg" alt="">
+      <img class="landing-slide" src="images/hero4.jpg" alt="">
+    </div>
+  </div>
+
+  <div class="landing-content container">
+    <h1 class="landing-title">dailybeans</h1>
+    <p class="landing-tagline">The Grind Never Bean So Good.</p>
+    <div class="landing-cta">
+      <a href="menu.html" class="btn-ghost">Pick Up Now</a>
+      <a href="menu.html#order" class="btn-ghost">Order in Advance</a>
+    </div>
+<div> </div>
+    <!-- dots (JS will sync) -->
+    <div class="landing-dots" id="heroDots" role="tablist" aria-label="Hero slides"></div>
+  </div>
+</section>
+
+
+  <!-- WELCOME BUBBLE (duck artwork image) -->
+  <section id="about" class="hello-intro">
+    <div class="container hello-duck">
+      <img src="images/hello-duck.png" alt="Duck saying hey there with coffee" class="hello-duck-img">
+    </div>
+  </section>
+
+  <!-- DAILY MUST HAVES: lighter cream background + left/right arrows -->
+  <section class="must-section" id="must">
+    <div class="container">
+      <h2 class="section-title center">Daily Must-Haves</h2>
+
+      <div class="carousel is-enhanced" data-autoplay="true" data-interval="3500" data-step="1">
+        <!-- Left / Right arrows (simple < >) -->
+        <button class="caro-btn prev" aria-label="Previous" type="button">&lt;</button>
+
+        <div class="carousel-viewport" tabindex="0" aria-roledescription="carousel" aria-label="Daily Must-Haves">
+          <div class="carousel-track" id="mustTrack" role="group">
+            <a href="menu.html" class="must-card"><img src="images/cold-brew.jpg"   alt="Iced coffee"></a>
+            <a href="menu.html" class="must-card"><img src="images/oat-latte.jpg"   alt="Latte with pastry"></a>
+            <a href="menu.html" class="must-card"><img src="images/beans.jpg"       alt="Coffee beans"></a>
+            <a href="menu.html" class="must-card"><img src="images/croissant.jpg"   alt="Fresh pastry"></a>
+            <a href="menu.html" class="must-card"><img src="images/matcha.jpg"      alt="Matcha"></a>
+            <a href="menu.html" class="must-card"><img src="images/muffin.jpg"      alt="Chocolate muffin"></a>
+            <a href="menu.html" class="must-card"><img src="images/americano.jpg"   alt="Americano"></a>
+          </div>
+        </div>
+
+        <button class="caro-btn next" aria-label="Next" type="button">&gt;</button>
+      </div>
+
+      <!-- pagination dots (JS fills) -->
+      <div class="caro-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+<!-- FIRST LINE SIPPERS SECTION -->
+<section class="sippers-section">
+  <div class="container">
+    <div class="sippers-header">
+      <h2>First Line Sippers ☕</h2>
+      <a href="#" class="sippers-follow">Follow us on @dailybeans</a>
+    </div>
+
+    <div class="sippers-grid">
+      <div class="sipper-card">
+        <img src="images/sipper1.jpg" alt="customer enjoying latte">
+        <div class="sipper-review">
+          <p>“The vibe here is unbeatable — every drink feels like a hug.”</p>
+          <span>@brewgal</span>
+        </div>
+      </div>
+      <div class="sipper-card">
+        <img src="images/sipper2.jpg" alt="friends at cafe">
+        <div class="sipper-review">
+          <p>“Our weekend ritual: matcha x laughter at the cozy corner.”</p>
+          <span>@beancrew</span>
+        </div>
+      </div>
+      <div class="sipper-card">
+        <img src="images/sipper3.jpg" alt="student studying with coffee">
+        <div class="sipper-review">
+          <p>“Where assignments get done — one cup at a time.”</p>
+          <span>@lattelearner</span>
+        </div>
+      </div>
+      <div class="sipper-card">
+        <img src="images/sipper4.jpg" alt="customer taking photo of cold brew">
+        <div class="sipper-review">
+          <p>“Dailybeans makes me want to start mornings early. Yes, really.”</p>
+          <span>@morningmug</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- PERKS -->
+  <section class="section perks">
+    <div class="container">
+      <h2 class="section-title center">Perks Worth Brewing For</h2>
+      <p class="perks-intro center">
+        Earn rewards, enjoy exclusive offers, and sip your way to something special.
+      </p>
+
+      <div class="perks-grid">
+        <div class="perk-card">
+          <img src="images/perk-egift.jpg" alt="Send an eGift">
+          <h3>Send an eGift</h3>
+          <p>Share the love — send your friends a digital coffee treat from dailybeans.</p>
+          <a href="#" class="perk-link">Send Now →</a>
+        </div>
+
+        <div class="perk-card">
+          <img src="images/perk-sustain.jpg" alt="Go Green with dailybeans">
+          <h3>Go Green</h3>
+          <p>Bring your own cup and enjoy a discount while keeping our planet happy.</p>
+          <a href="#" class="perk-link">Learn More →</a>
+        </div>
+
+        <div class="perk-card">
+          <img src="images/perk-rewards.jpg" alt="dailybeans Rewards">
+          <h3>dailybeans Rewards</h3>
+          <p>Join our loyalty program for special perks, early access, and birthday surprises.</p>
+          <a href="#" class="perk-link">Join Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mega-footer">
+    <div class="footer-wrap">
+      <div class="footer-grid container">
+        <div class="footer-col">
+  <h4 class="footer-title">Our Locations</h4>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=227+Upper+Thomson+Road+Singapore+574359" target="_blank">
+      227 Upper Thomson Road Singapore 574359
+    </a><br>
+    <a href="tel:+6587723778" class="muted">Tel: +65 8772 3778</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=314+Joo+Chiat+Road+Singapore+427565" target="_blank">
+      314 Joo Chiat Road Singapore 427565
+    </a><br>
+    <a href="tel:+6588895657" class="muted">Tel: +65 8889 5657</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=4+Everton+Park+%2301-42+Singapore+080004" target="_blank">
+      4 Everton Park #01-42 Singapore 080004
+    </a><br>
+    <a href="tel:+6583080103" class="muted">Tel: +65 8308 0103</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=551+Bukit+Timah+Road+Singapore+269692" target="_blank">
+      551 Bukit Timah Road Singapore 269692
+    </a><br>
+    <a href="tel:+6585121355" class="muted">Tel: +65 8512 1355</a>
+  </address>
+
+  <div class="loc">
+    <strong>All outlets are open from 9 am to 9 pm</strong>
+    <div class="icons-row">
+      <div class="amenity">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12.55a11 11 0 0 1 14 0"></path>
+          <path d="M8.5 16.05a6 6 0 0 1 7 0"></path>
+          <line x1="12" y1="20" x2="12" y2="20"></line>
+        </svg>
+        <span>Free Wi-Fi</span>
+      </div>
+      <div class="amenity">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+        <span>Charging Ports</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        <nav class="footer-col footer-links" aria-label="Footer links">
+          <a href="menu.html">Menu</a>
+          <a href="drink-coldbrew.html">Featured</a>
+          <a href="#where">Locations</a>
+          <a href="mailto:hello@dailybeans.example">Contact Us</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </nav>
+
+        <div class="footer-col footer-brand">
+          <div class="brandline">dailybeans</div>
+          <p class="credit">A cozy concept brewed for students and neighbors alike.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram" title="Instagram" class="ico">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook" title="Facebook" class="ico">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5.03 3.68 9.2 8.49 9.94v-7.03H8.11V12h2.38v-2.3c0-2.35 1.4-3.65 3.54-3.65 1.02 0 2.09.18 2.09.18v2.3h-1.18c-1.17 0-1.53.73-1.53 1.48V12h2.61l-.42 2.97h-2.19v7.03C18.32 21.26 22 17.09 22 12.06z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-legal container">
+        <p>© <span id="year"></span> dailybeans • see you for your next sip.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // keep the year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Daily Must-Haves — enhanced carousel */
+    (() => {
+      const root   = document.querySelector('.carousel.is-enhanced');
+      if (!root) return;
+
+      const track  = root.querySelector('.carousel-track');
+      const view   = root.querySelector('.carousel-viewport');
+      const prev   = root.querySelector('.caro-btn.prev');
+      const next   = root.querySelector('.caro-btn.next');
+      const dotsEl = document.querySelector('.caro-dots');
+
+      // config via data-*
+      const AUTOPLAY   = root.dataset.autoplay === 'true';
+      const INTERVAL   = Number(root.dataset.interval || 3500);
+      const STEP_ITEMS = Number(root.dataset.step || 1);
+
+      // Helpers
+      const cardWidth  = () => track.querySelector('.must-card')?.getBoundingClientRect().width || 240;
+      const gap        = () => parseFloat(getComputedStyle(track).columnGap || 22);
+      const stepPx     = () => STEP_ITEMS * (cardWidth() + gap());
+
+      // Build dots based on items in view
+      function pagesCount() {
+        const totalW = track.scrollWidth;
+        const visible = view.getBoundingClientRect().width;
+        const step = stepPx();
+        return Math.max(1, Math.ceil((totalW - visible) / step) + 1);
+      }
+      function rebuildDots() {
+        dotsEl.innerHTML = '';
+        const n = pagesCount();
+        for (let i = 0; i < n; i++) {
+          const d = document.createElement('span');
+          d.className = 'caro-dot' + (i === 0 ? ' is-active' : '');
+          d.dataset.index = i;
+          d.addEventListener('click', () => goTo(i));
+          dotsEl.appendChild(d);
+        }
+      }
+      function setActiveDot() {
+        const idx = Math.round(track.scrollLeft / stepPx());
+        [...dotsEl.children].forEach((dot, i) => {
+          dot.classList.toggle('is-active', i === idx);
+        });
+      }
+
+      // Movement
+      function nudge(dir) {
+        track.scrollBy({ left: dir * stepPx(), behavior: 'smooth' });
+      }
+      function goTo(pageIndex) {
+        track.scrollTo({ left: pageIndex * stepPx(), behavior: 'smooth' });
+      }
+
+      // Buttons
+      prev.addEventListener('click', () => nudge(-1));
+      next.addEventListener('click', () => nudge(+1));
+
+      // Keyboard (when viewport focused)
+      view.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft')  { e.preventDefault(); nudge(-1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); nudge(+1); }
+      });
+
+      // Update dots on scroll
+      let scrollToId;
+      track.addEventListener('scroll', () => {
+        if (scrollToId) cancelAnimationFrame(scrollToId);
+        scrollToId = requestAnimationFrame(setActiveDot);
+      });
+
+      // Autoplay with pause on hover/focus
+      let timer = null;
+      function startAuto() {
+        if (!AUTOPLAY || timer) return;
+        timer = setInterval(() => {
+          const maxLeft = track.scrollWidth - track.clientWidth - 2;
+          const atEnd   = track.scrollLeft >= maxLeft;
+          if (atEnd) { track.scrollTo({ left: 0, behavior: 'smooth' }); return; }
+          nudge(+1);
+        }, INTERVAL);
+      }
+      function stopAuto() { if (timer) { clearInterval(timer); timer = null; } }
+
+      root.addEventListener('mouseenter', stopAuto);
+      root.addEventListener('mouseleave', startAuto);
+      view .addEventListener('focusin',  stopAuto);
+      view .addEventListener('focusout', startAuto);
+
+      // Init
+      rebuildDots();
+      setActiveDot();
+      startAuto();
+
+      // Recompute dots on resize (card widths change)
+      window.addEventListener('resize', () => {
+        const activeIndex = Math.round(track.scrollLeft / stepPx());
+        rebuildDots();
+        goTo(activeIndex);
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      const track = document.getElementById('heroTrack');
+      const dotsWrap = document.getElementById('heroDots');
+      if (!track || !dotsWrap) return;
+    
+      const slides = [...track.querySelectorAll('.landing-slide')];
+      const count = slides.length;
+      let index = 0;
+      let timer = null;
+      const INTERVAL = 5000; // ms between swipes
+    
+      // build dots
+      slides.forEach((_, i) => {
+        const b = document.createElement('button');
+        b.className = 'landing-dot' + (i === 0 ? ' is-active' : '');
+        b.type = 'button';
+        b.setAttribute('role', 'tab');
+        b.setAttribute('aria-label', `Go to slide ${i+1}`);
+        b.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(b);
+      });
+    
+      function setDots(i){
+        [...dotsWrap.children].forEach((d, n) => d.classList.toggle('is-active', n === i));
+      }
+    
+      function goTo(i){
+        index = (i + count) % count;
+        track.style.transform = `translateX(-${index * 100}%)`;
+        setDots(index);
+      }
+    
+      function next(){ goTo(index + 1); }
+    
+      function start(){
+        if (timer) return;
+        timer = setInterval(next, INTERVAL);
+      }
+      function stop(){
+        if (!timer) return;
+        clearInterval(timer); timer = null;
+      }
+    
+      // pause on hover/focus
+      const hero = document.querySelector('.landing-hero');
+      hero?.addEventListener('mouseenter', stop);
+      hero?.addEventListener('mouseleave', start);
+      hero?.addEventListener('focusin',  stop);
+      hero?.addEventListener('focusout', start);
+    
+      // init
+      goTo(0);
+      start();
+    
+      // optional: swipe with keyboard when hero is focused
+      hero?.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+        if (e.key === 'ArrowLeft')  { e.preventDefault(); goTo(index - 1); }
+      });
+    })();
+    </script>
+    <script>
+  // ---- Simple shared cart store (count only) ----
+  const CART_KEY = "dbCartCount";
+  function getCartCount(){ return Number(localStorage.getItem(CART_KEY) || 0); }
+  function setCartCount(n){ localStorage.setItem(CART_KEY, String(n)); updateCartBadge(); }
+  function incCartCount(d=1){ setCartCount(getCartCount()+d); }
+  function updateCartBadge(){
+    const b = document.getElementById('cartCount');
+    if (b) b.textContent = getCartCount();
+  }
+  // init badge each load
+  updateCartBadge();
+</script>
+<script>
+  // ---- Simple shared cart store (count only) ----
+  const CART_KEY = "dbCartCount";
+  function getCartCount(){ return Number(localStorage.getItem(CART_KEY) || 0); }
+  function setCartCount(n){ localStorage.setItem(CART_KEY, String(n)); updateCartBadge(); }
+  function incCartCount(d=1){ setCartCount(getCartCount()+d); }
+  function updateCartBadge(){
+    const b = document.getElementById('cartCount');
+    if (b) b.textContent = getCartCount();
+  }
+  // init badge each load
+  updateCartBadge();
+</script>
+
+</body>
+</html>

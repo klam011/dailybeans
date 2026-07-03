@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>dailybeans • Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- 💡 FAVICON (unchanged) -->
+  <link rel="preload" as="image" href="kbeans-icon.png?cb=20251005">
+  <link rel="icon" href="kbeans-icon.png?cb=20251005" sizes="any" type="image/png">
+  <link rel="shortcut icon" href="kbeans-icon.png?cb=20251005">
+  <link rel="apple-touch-icon" href="kbeans-icon.png?cb=20251005">
+
+  <!-- Fonts (same as home) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="theme-dailybeans">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="kbeans-icon.png?cb=20251005" alt="dailybeans logo">
+        dailybeans
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="#about">About Us</a>
+        <a class="active" href="menu.html">Menu</a>
+        <a href="drink-coldbrew.html">Featured</a>
+         <!-- Cart (new) -->
+<a href="menu.html#cart" class="cart-link" aria-label="View cart" title="Cart">
+  🛒
+  <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- MENU (single container with heading + list) -->
+  <section class="menu-section">
+    <div class="menu-container container">
+      <header class="menu-header">
+        <h1>Our Menu</h1>
+        <p>Hand-pulled shots, slow-steeped brews, and fresh bakes — daily.</p>
+      </header>
+
+      <!-- Two-column menu sections -->
+      <div class="menu-sections">
+        <!-- Coffee -->
+        <div class="menu-section-col">
+          <h3>Coffee</h3>
+          <ul class="menu-list">
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Espresso</div>
+                <div class="desc">Rich, syrupy single shot.</div>
+              </div>
+              <div class="price">$3.20</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Americano</div>
+                <div class="desc">Espresso with hot water — smooth & balanced.</div>
+              </div>
+              <div class="price">$3.90</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Latte</div>
+               
+                <div class="desc">Silky steamed milk over double shot.</div>
+              </div>
+              <div class="price">$5.20</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Cappuccino</div>
+                <div class="desc">Equal parts espresso, milk, and foam.</div>
+              </div>
+              <div class="price">$4.80</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Mocha</div>
+                <div class="desc">Espresso, chocolate, and milk.</div>
+              </div>
+              <div class="price">$5.50</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cold Brews -->
+        <div class="menu-section-col">
+          <h3>Cold Brews</h3>
+          <ul class="menu-list">
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Signature Cold Brew <span class="badge">House Favorite</span></div>
+                <div class="desc">24-hour steep • chocolate-nut finish</div>
+              </div>
+              <div class="price">$4.90</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Oat Velvet Cold Brew</div>
+                <div class="desc">Creamy oat milk, caramel drizzle.</div>
+              </div>
+              <div class="price">$5.60</div>
+            </li>
+            
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Caramel Cold Brew</div>
+                <div class="desc">Sweet caramel syrup blended with smooth cold brew and topped with cream.</div>
+              </div>
+              <div class="price">$5.70</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Hazelnut Mocha Cold Brew</div>
+                <div class="desc">Rich hazelnut & chocolate notes in our signature cold brew.</div>
+              </div>
+              <div class="price">$5.80</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tea & Others -->
+        <div class="menu-section-col">
+          <h3>Tea & Others</h3>
+          <ul class="menu-list">
+            <li class="menu-item-row">
+              <div>
+                <div class="name">English Breakfast</div>
+                <div class="desc">Classic black tea.</div>
+              </div>
+              <div class="price">$3.50</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Matcha Latte</div>
+                <div class="desc">Ceremonial grade matcha.</div>
+              </div>
+              <div class="price">$5.20</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Chai Latte</div>
+                <div class="desc">Spiced & cozy.</div>
+              </div>
+              <div class="price">$5.00</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pastries -->
+        <div class="menu-section-col">
+          <h3>Pastries</h3>
+          <ul class="menu-list">
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Butter Croissant</div>
+                <div class="desc">Flaky French butter layers, baked each morning.</div>
+              </div>
+              <div class="price">$3.50</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Almond Financier</div>
+                <div class="desc">Nutty, moist, crisp edges.</div>
+              </div>
+              <div class="price">$3.80</div>
+            </li>
+            <li class="menu-item-row">
+              <div>
+                <div class="name">Chocolate Muffin</div>
+                <div class="desc">Decadent cocoa crumb.</div>
+              </div>
+              <div class="price">$3.90</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FIRST LINE SIPPERS SECTION -->
+  <section class="sippers-section">
+    <div class="container">
+      <div class="sippers-header">
+        <h2>First Line Sippers ☕</h2>
+        <a href="#" class="sippers-follow">Follow us on @dailybeans</a>
+      </div>
+
+      <div class="sippers-grid">
+        <div class="sipper-card">
+          <img src="images/sipper1.jpg" alt="customer enjoying latte">
+          <div class="sipper-review">
+            <p>“The vibe here is unbeatable — every drink feels like a hug.”</p>
+            <span>@brewgal</span>
+          </div>
+        </div>
+        <div class="sipper-card">
+          <img src="images/sipper2.jpg" alt="friends at cafe">
+          <div class="sipper-review">
+            <p>“Our weekend ritual: matcha x laughter at the cozy corner.”</p>
+            <span>@beancrew</span>
+          </div>
+        </div>
+        <div class="sipper-card">
+          <img src="images/sipper3.jpg" alt="student studying with coffee">
+          <div class="sipper-review">
+            <p>“Where assignments get done — one cup at a time.”</p>
+            <span>@lattelearner</span>
+          </div>
+        </div>
+        <div class="sipper-card">
+          <img src="images/sipper4.jpg" alt="customer taking photo of cold brew">
+          <div class="sipper-review">
+            <p>“Dailybeans makes me want to start mornings early. Yes, really.”</p>
+            <span>@morningmug</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+<footer class="mega-footer">
+  <div class="footer-wrap">
+    <div class="footer-grid container">
+      <!-- Col 1: Locations -->
+      <div class="footer-col">
+  <h4 class="footer-title">Our Locations</h4>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=227+Upper+Thomson+Road+Singapore+574359" target="_blank">
+      227 Upper Thomson Road Singapore 574359
+    </a><br>
+    <a href="tel:+6587723778" class="muted">Tel: +65 8772 3778</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=314+Joo+Chiat+Road+Singapore+427565" target="_blank">
+      314 Joo Chiat Road Singapore 427565
+    </a><br>
+    <a href="tel:+6588895657" class="muted">Tel: +65 8889 5657</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=4+Everton+Park+%2301-42+Singapore+080004" target="_blank">
+      4 Everton Park #01-42 Singapore 080004
+    </a><br>
+    <a href="tel:+6583080103" class="muted">Tel: +65 8308 0103</a>
+  </address>
+
+  <address class="loc">
+    <a href="https://www.google.com/maps?q=551+Bukit+Timah+Road+Singapore+269692" target="_blank">
+      551 Bukit Timah Road Singapore 269692
+    </a><br>
+    <a href="tel:+6585121355" class="muted">Tel: +65 8512 1355</a>
+  </address>
+
+  <div class="loc">
+    <strong>All outlets are open from 9 am to 9 pm</strong>
+    <div class="icons-row">
+      <div class="amenity">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12.55a11 11 0 0 1 14 0"></path>
+          <path d="M8.5 16.05a6 6 0 0 1 7 0"></path>
+          <line x1="12" y1="20" x2="12" y2="20"></line>
+        </svg>
+        <span>Free Wi-Fi</span>
+      </div>
+      <div class="amenity">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+        <span>Charging Ports</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Col 2: Quick links -->
+      <nav class="footer-col footer-links" aria-label="Footer links">
+        <a href="menu.html">Menu</a>
+        <a href="drink-coldbrew.html">Featured</a>
+        <a href="#where">Locations</a>
+        <a href="mailto:hello@dailybeans.example">Contact Us</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+      </nav>
+
+      <!-- Col 3: Brand + socials -->
+      <div class="footer-col footer-brand">
+        <div class="brandline">dailybeans</div>
+        <p class="credit">A cozy concept brewed for students and neighbors alike.</p>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram" title="Instagram" class="ico">
+            <!-- instagram svg -->
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" title="Facebook" class="ico">
+            <!-- facebook svg -->
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5.03 3.68 9.2 8.49 9.94v-7.03H8.11V12h2.38v-2.3c0-2.35 1.4-3.65 3.54-3.65 1.02 0 2.09.18 2.09.18v2.3h-1.18c-1.17 0-1.53.73-1.53 1.48V12h2.61l-.42 2.97h-2.19v7.03C18.32 21.26 22 17.09 22 12.06z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal container">
+      <p>© <span id="year"></span> dailybeans • see you for your next sip.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  // ---- Simple shared cart store (count only) ----
+  const CART_KEY = "dbCartCount";
+  function getCartCount(){ return Number(localStorage.getItem(CART_KEY) || 0); }
+  function setCartCount(n){ localStorage.setItem(CART_KEY, String(n)); updateCartBadge(); }
+  function incCartCount(d=1){ setCartCount(getCartCount()+d); }
+  function updateCartBadge(){
+    const b = document.getElementById('cartCount');
+    if (b) b.textContent = getCartCount();
+  }
+  // init badge each load
+  updateCartBadge();
+</script>
+<script>
+  (() => {
+    const rows = [...document.querySelectorAll('.menu-item-row')];
+    if (!rows.length) return;
+  
+    // make rows keyboard clickable
+    rows.forEach(row => {
+      row.setAttribute('tabindex', '0');
+      row.setAttribute('role', 'button');
+  
+      // mouse
+      row.addEventListener('click', (e) => handleAdd(row, e));
+      // keyboard
+      row.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleAdd(row, e); }
+      });
+    });
+  
+    function handleAdd(row, evt){
+      // press feedback (ripple position)
+      const r = row.getBoundingClientRect();
+      const x = (evt.clientX || (r.left + r.width/2)) - r.left;
+      const y = (evt.clientY || (r.top  + r.height/2)) - r.top;
+      row.style.setProperty('--rx', `${x}px`);
+      row.style.setProperty('--ry', `${y}px`);
+      row.classList.add('is-pressing');
+  
+      // small “added” highlight
+      row.classList.add('added');
+      setTimeout(() => row.classList.remove('is-pressing'), 220);
+      setTimeout(() => row.classList.remove('added'), 1200);
+  
+      // update cart count
+      incCartCount(1);
+  
+      // fly an emoji to the cart
+      flyToCart(evt.clientX || (r.left + r.width/2), evt.clientY || (r.top + r.height/2));
+    }
+  
+    function flyToCart(fromX, fromY){
+      const cart = document.querySelector('.cart-link');
+      if (!cart) return;
+  
+      const t = cart.getBoundingClientRect();
+      const toX = t.left + t.width/2;
+      const toY = t.top  + t.height/2;
+  
+      const f = document.createElement('div');
+      f.className = 'fly-emoji';
+      f.textContent = '🛒';
+      f.style.left = `${fromX - 11}px`;
+      f.style.top  = `${fromY - 11}px`;
+      document.body.appendChild(f);
+  
+      requestAnimationFrame(() => {
+        f.style.transform = `translate(${toX - fromX}px, ${toY - fromY}px) scale(.6)`;
+        f.style.opacity = '0';
+      });
+  
+      setTimeout(() => f.remove(), 650);
+    }
+  })();
+  </script>
+
+  
+<script>
+  // keep the year current (you can keep this once on the page)
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
